@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stopwatch – Task 02</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- Header -->
+    <div class="header">
+      <div class="header-icon">⏱️</div>
+      <h1>Stopwatch</h1>
+      <p>Measure and record time intervals with precision</p>
+    </div>
+
+    <!-- Main Card -->
+    <div class="card">
+
+      <!-- Display -->
+      <div class="display">
+        <div class="time-ring">
+          <svg class="ring-svg" viewBox="0 0 220 220">
+            <circle class="ring-bg"     cx="110" cy="110" r="100" />
+            <circle class="ring-fill"   cx="110" cy="110" r="100" id="ringFill" />
+          </svg>
+          <div class="time-text">
+            <span id="hours">00</span><span class="sep">:</span><span id="minutes">00</span><span class="sep">:</span><span id="seconds">00</span><span class="ms" id="milliseconds">.00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Status badge -->
+      <div class="status-badge" id="statusBadge">Ready</div>
+
+      <!-- Controls -->
+      <div class="controls">
+        <button class="btn btn-secondary" id="resetBtn" disabled>
+          <span class="btn-icon">↺</span>
+          Reset
+        </button>
+        <button class="btn btn-primary" id="startBtn">
+          <span class="btn-icon" id="startIcon">▶</span>
+          <span id="startLabel">Start</span>
+        </button>
+        <button class="btn btn-secondary" id="lapBtn" disabled>
+          <span class="btn-icon">⚑</span>
+          Lap
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Lap Times -->
+    <div class="laps-card" id="lapsCard">
+      <div class="laps-header">
+        <h2>Lap Times</h2>
+        <span class="lap-count" id="lapCount">0 laps</span>
+      </div>
+      <div class="laps-list" id="lapsList">
+        <div class="laps-empty" id="lapsEmpty">
+          <span>🏁</span>
+          <p>No laps recorded yet</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
